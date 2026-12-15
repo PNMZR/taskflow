@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+*.joblib
+# Java / Maven
+target/
+*.class
+# Node / Vite
+node_modules/
+dist/
+*.local
+# 环境与 IDE
+.env
+*.log
+.idea/
+.vscode/
+.DS_Store
