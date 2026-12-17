@@ -3,7 +3,7 @@ import ReactDOM from 'react-dom/client'
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
 import { AuthProvider, useAuth } from './auth/AuthContext'
 import LoginPage from './pages/LoginPage'
-import TaskPage from './pages/TaskPage'
+import TaskPage from './pages/TaskPage' 
 import './styles.css'
 
 function Protected({ children }: { children: React.ReactNode }) {
