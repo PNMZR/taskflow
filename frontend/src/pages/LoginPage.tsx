@@ -1,7 +1,9 @@
 import { useState } from 'react'
+import { useNavigate } from 'react-router-dom'
 import { useAuth } from '../auth/AuthContext'
 
 export default function LoginPage() {
+  const navigate = useNavigate()
   const { login, register } = useAuth()
   const [email, setEmail] = useState('demo@example.com')
   const [password, setPassword] = useState('password123')
@@ -15,6 +17,7 @@ export default function LoginPage() {
     try {
       if (mode === 'login') await login(email, password)
       else await register(email, password)
+      navigate('/', { replace: true }) // 登录成功 → 跳到任务页
     } catch (err: any) {
       setError(err.message || '操作失败')
     } finally { setBusy(false) }
